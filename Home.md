@@ -4,7 +4,7 @@ This Wiki is available in English and Portuguese
 Essa Wiki está disponível em Inglês e Português
 
 ## File Formats
-* PAF Video Technology
+* [PAF Video Technology](https://github.com/Edu371/Outlive/wiki/PAF)
 
 ## Files:
 * Outlive.dat
