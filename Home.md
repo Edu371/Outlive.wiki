@@ -6,7 +6,7 @@ Essa Wiki está disponível em Inglês e Português
 ## File Formats
 * [PAF Video Technology](https://github.com/Edu371/Outlive/wiki/PAF)
 
-## Files:
+## Files
 * Outlive.dat
 * music.dat
 * Menu00.paf
