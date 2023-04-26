@@ -76,43 +76,59 @@ keeping the section of previous frame
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section0.png)  
 
 **Mode 1**  
-Multiply first pixel of section by 16  
+Multiply pixel 0 by 16  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section1.png)  
 
 **Mode 2**  
+Multiply pixels 0, 1, 2, 3 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section2.png)  
 
 **Mode 3**  
+Multiply pixels 0, 1 by 4  
+Multiply and pixel 2 by 8  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section3.png)  
 
 **Mode 4**  
+Multiply pixels 0, 1 by 4  
+Add pixel 0 * 4 in index 8  
+Multiply pixel 2 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section4.png) 
  
 **Mode 5**  
+Multiply pixel 0 by 8  
+Multiply pixels 1, 2 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section5.png)  
 
 **Mode 6**  
+Multiply pixels 4, 5, 6 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section6.png)  
 
 **Mode 7**  
+Multiply pixels 0, 5, 6 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section7.png)  
 
 **Mode 8**  
+Multiply pixels 0, 1, 2 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section8.png)  
 
 **Mode 9**  
+Multiply pixels 0, 1, 6 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section9.png)  
 
 **Mode A**  
+Multiply pixels 0, 1 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/sectionA.png)  
 
 **Mode B**  
+Multiply pixels 4, 9 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/sectionB.png)  
 
 **Mode C**  
+Multiply pixels 8, 9 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/sectionC.png)  
 
 **Mode D**  
+Multiply pixels 0, 5 by 4  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/sectionD.png)  
 
 **Mode E**  
