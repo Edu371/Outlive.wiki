@@ -121,4 +121,5 @@ Default mode, no modification
 
 **Mode F**  
 
-### Sections
+### Sections  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/sections_order.png)  
