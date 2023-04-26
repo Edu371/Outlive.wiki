@@ -49,7 +49,7 @@ Charset ISO-8859-1
 ```
 0-3:         Data Type                              [03 00 00 00]
 4-7:         Size
-8-11:        Language (0 = Portuguese, 1 = English)
+8-11:        Language (0 = Português, 1 = English)
 12-15:       Unknown  (302)                         [2E 01 00 00]
 16-(8+size): Text
 ```
@@ -58,7 +58,36 @@ Charset ISO-8859-1
 ```
 0-3:                          Data Type [04 00 00 00]
 4-7:                          Size
-8-11:                         Copy Table Size (sections count + 6)
+8-11:                         Copy Table Size (sections_count / 2 + 6)
 12-(8+Copy_Table_size):       Copy_Table
 (8+Copy_Table_size)-(8+Size): Data
 ```
+
+## Frame Structure
+### Copy Table
+4-bit indicators (16 modes)  
+
+**Mode 0**  
+Add a transparent section RGBA (0, 0, 0, 0)  
+keeping the section of previous frame  
+
+**Mode 1**  
+Multiply firt pixel of section by 16  
+
+**Mode 2**  
+**Mode 3**  
+**Mode 4**  
+**Mode 5**  
+**Mode 6**  
+**Mode 7**  
+**Mode 8**  
+**Mode 9**  
+**Mode A**  
+**Mode B**  
+**Mode C**  
+**Mode D**  
+**Mode E**  
+Default mode, no modification  
+**Mode F**  
+
+### Sections
