@@ -67,31 +67,58 @@ Charset ISO-8859-1
 ### Copy Table
 4-bit indicators (16 modes)  
 
+**Example Section**  
+![Example Section](https://github.com/Edu371/Outlive/blob/main/Examples/section.png)  
+
 **Mode 0**  
 Add a transparent section RGBA (0, 0, 0, 0)  
 keeping the section of previous frame  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section0.png)  
 
 **Mode 1**  
 Multiply first pixel of section by 16  
-Unmodified Section:  
-![Example Section](https://github.com/Edu371/Outlive/blob/main/Examples/section.png)  
-Mode 1:  
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section1.png)  
+
 **Mode 2**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section2.png)  
+
 **Mode 3**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section3.png)  
+
 **Mode 4**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section4.png) 
+ 
 **Mode 5**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section5.png)  
+
 **Mode 6**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section6.png)  
+
 **Mode 7**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section7.png)  
+
 **Mode 8**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section8.png)  
+
 **Mode 9**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section9.png)  
+
 **Mode A**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/sectionA.png)  
+
 **Mode B**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/sectionB.png)  
+
 **Mode C**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/sectionC.png)  
+
 **Mode D**  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/sectionD.png)  
+
 **Mode E**  
 Default mode, no modification  
-![Example Section](https://github.com/Edu371/Outlive/blob/main/Examples/section.png)  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section.png)  
+
 **Mode F**  
 
 ### Sections
