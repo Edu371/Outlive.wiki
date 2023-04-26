@@ -72,8 +72,11 @@ Add a transparent section RGBA (0, 0, 0, 0)
 keeping the section of previous frame  
 
 **Mode 1**  
-Multiply firt pixel of section by 16  
-
+Multiply first pixel of section by 16  
+Unmodified Section:  
+![Example Section](https://github.com/Edu371/Outlive/blob/main/Examples/section.png)  
+Mode 1:  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/section1.png)  
 **Mode 2**  
 **Mode 3**  
 **Mode 4**  
@@ -88,6 +91,7 @@ Multiply firt pixel of section by 16
 **Mode D**  
 **Mode E**  
 Default mode, no modification  
+![Example Section](https://github.com/Edu371/Outlive/blob/main/Examples/section.png)  
 **Mode F**  
 
 ### Sections
