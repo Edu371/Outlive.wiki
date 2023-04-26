@@ -4,7 +4,7 @@ PAF Video Technology is video format developed by Continuum Entertainment betwee
 
 **Português:**  
 PAF Video Technology é um formato de vídeo desenvolvido pela Continuum Entertainment entre 1996 e 2001, A Versão usada no jogo é a 2.0
-
+## Structure
 ### Header (128 bytes)
 ```
 0-7:    Magic "PAF 2.0"
