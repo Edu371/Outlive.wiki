@@ -14,7 +14,7 @@ Sections (36 bytes):
   32-35: Offset
 ```
 
-**Header.py**
+**Header.py** output:  
 
 ```
 [GRAPH_SPR]                      4108
