@@ -138,4 +138,9 @@ Default mode, no modification
 **Mode F**  
 
 ### Sections  
-![](https://github.com/Edu371/Outlive/blob/main/Examples/sections_order.png)  
+12-bit per pixel  
+a section have 16 pixels (24 bytes)  
+
+![](https://github.com/Edu371/Outlive/blob/main/Examples/semi-section.png)  
+![](https://github.com/Edu371/Outlive/blob/main/Examples/sections_order.png)
+![](https://github.com/Edu371/Outlive/blob/main/Examples/indicator.png)  
