@@ -136,6 +136,8 @@ Default mode, no modification
 ![](https://github.com/Edu371/Outlive/blob/main/Examples/section.png)  
 
 **Mode F**  
+Add X transparent sections RGBA (0, 0, 0, 0)  
+X = 17 + (next Mode - 14)
 
 ### Sections  
 12-bit per pixel  
