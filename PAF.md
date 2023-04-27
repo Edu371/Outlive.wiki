@@ -50,7 +50,7 @@ Charset ISO-8859-1
 0-3:         Data Type                              [03 00 00 00]
 4-7:         Size
 8-11:        Language (0 = Português, 1 = English)
-12-15:       Unknown  (302)                         [2E 01 00 00]
+12-15:       Final Frame                            [2E 01 00 00]
 16-(8+size): Text
 ```
 
