@@ -6,4 +6,4 @@ PT: Última cutscene do jogo, roda após a última missão da campanha coop, "A 
 Size: 159.860.456 bytes  
 Frames: 4245  
 Resolution: 640x300  
-[Youtube]()
+[Youtube](https://www.youtube.com/watch?v=cSt7A2QonE8)
