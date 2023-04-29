@@ -73,42 +73,42 @@ Sections (36 bytes):
 <a href="../Pict">[PICT_COOP_640]</a>                  136824841
 <a href="../Pict">[PICT_COOP_800]</a>                  137907689
 <a href="../Pict">[PICT_COOP_1024]</a>                 139603657
-[GRAPH_INT_ROB_640]              142379241
+<a href="../Graph">[GRAPH_INT_ROB_640]</a>              142379241
 [MAPA_CEL_ROB_640]               143852489
 [MOUSE_ANIM_ROB_640]             143864108
 [CONST_ROB_640]                  143866628
 [HOT_ROB_640]                    143867832
 [FONT_ROB_640]                   143980955
 [SIMBOLO_ROB_640]                143982667
-[GRAPH_INT_ROB_800]              143990708
+<a href="../Graph">[GRAPH_INT_ROB_800]</a>              143990708
 [MAPA_CEL_ROB_800]               146019712
 [MOUSE_ANIM_ROB_800]             146031331
 [CONST_ROB_800]                  146033851
 [HOT_ROB_800]                    146035055
 [FONT_ROB_800]                   146148178
 [SIMBOLO_ROB_800]                146149890
-[GRAPH_INT_ROB_1024]             146157931
+<a href="../Graph">[GRAPH_INT_ROB_1024]</a>             146157931
 [MAPA_CEL_ROB_1024]              149248643
 [MOUSE_ANIM_ROB_1024]            149260262
 [CONST_ROB_1024]                 149262782
 [HOT_ROB_1024]                   149263986
 [FONT_ROB_1024]                  149377109
 [SIMBOLO_ROB_1024]               149378821
-[GRAPH_INT_HUM_640]              149386862
+<a href="../Graph">[GRAPH_INT_HUM_640]</a>              149386862
 [MAPA_CEL_HUM_640]               150860648
 [MOUSE_ANIM_HUM_640]             150872267
 [CONST_HUM_640]                  150874787
 [HOT_HUM_640]                    150875991
 [FONT_HUM_640]                   150989114
 [SIMBOLO_HUM_640]                150990826
-[GRAPH_INT_HUM_800]              150998867
+<a href="../Graph">[GRAPH_INT_HUM_800]</a>              150998867
 [MAPA_CEL_HUM_800]               153028816
 [MOUSE_ANIM_HUM_800]             153040435
 [CONST_HUM_800]                  153042955
 [HOT_HUM_800]                    153044159
 [FONT_HUM_800]                   153157282
 [SIMBOLO_HUM_800]                153158994
-[GRAPH_INT_HUM_1024]             153167035
+<a href="../Graph">[GRAPH_INT_HUM_1024]</a>             153167035
 [MAPA_CEL_HUM_1024]              156289098
 [MOUSE_ANIM_HUM_1024]            156300717
 [CONST_HUM_1024]                 156303237
