@@ -1,4 +1,3 @@
-# Menu02.paf
 EN: monitor sparking, appears in "The Genetic Experiments" after mission 2 of the human campaign   
 PT: monitor soltando faíscas, aparece em "Os Experimentos Genéticos" após a missão 2 da campanha humana  
 
