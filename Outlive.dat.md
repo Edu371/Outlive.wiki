@@ -17,36 +17,36 @@ Sections (36 bytes):
 **Header.py** output:  
 <pre>
 <a href="./Sprite">[GRAPH_SPR]</a>                      4108
-<a href="../Sprite">[SUBPALETA]</a>                      12481239
+<a href="./Sprite">[SUBPALETA]</a>                      12481239
 [GUARD_MSK]                      13197983
 [FOG_MSK]                        13228747
 [STRING]                         13275855
 [MOVE]                           13293815
-<a href="../Sound">[SOUND]</a>                          13299861
+<a href="./Sound">[SOUND]</a>                          13299861
 [HELP]                           43604505
 [HELP_KEY]                       43642490
 [MARKET]                         43644130
 [INTELLIGENCE]                   43644330
-<a href="../Menu">[GRAPH_MENU]</a>                     43644510
-<a href="../Menu">[GRAPH_MENU_TELA_1]</a>              49311567
-<a href="../Menu">[GRAPH_MENU_TELA_2]</a>              49926007
-<a href="../Menu">[GRAPH_MENU_TELA_3]</a>              50540447
-<a href="../Menu">[GRAPH_MENU_TELA_4]</a>              51154887
-<a href="../Menu">[GRAPH_MENU_TELA_5]</a>              51769327
-<a href="../Menu">[GRAPH_MENU_TELA_6]</a>              52383767
-<a href="../Menu">[GRAPH_MENU_TELA_7]</a>              52998207
-<a href="../Menu">[GRAPH_MENU_TELA_8]</a>              53612647
-<a href="../Menu">[GRAPH_MENU_TELA_9]</a>              54227087
-<a href="../Menu">[GRAPH_MENU_TELA_10]</a>             54841527
-<a href="../Menu">[GRAPH_MENU_TELA_11]</a>             55455967
-<a href="../Menu">[GRAPH_MENU_TELA_12]</a>             56070407
-<a href="../Menu">[GRAPH_MENU_TELA_13]</a>             56684847
-<a href="../Menu">[GRAPH_MENU_TELA_14]</a>             57299287
-<a href="../Menu">[GRAPH_MENU_TELA_15]</a>             57913727
-<a href="../Menu">[GRAPH_MENU_TELA_16]</a>             58528167
-<a href="../Menu">[GRAPH_MENU_TELA_17]</a>             59142607
-<a href="../Menu">[GRAPH_MENU_TELA_18]</a>             59757047
-<a href="../Menu">[GRAPH_MENU_TELA_19]</a>             60371487
+<a href="./Menu">[GRAPH_MENU]</a>                     43644510
+<a href="./Menu">[GRAPH_MENU_TELA_1]</a>              49311567
+<a href="./Menu">[GRAPH_MENU_TELA_2]</a>              49926007
+<a href="./Menu">[GRAPH_MENU_TELA_3]</a>              50540447
+<a href="./Menu">[GRAPH_MENU_TELA_4]</a>              51154887
+<a href="./Menu">[GRAPH_MENU_TELA_5]</a>              51769327
+<a href="./Menu">[GRAPH_MENU_TELA_6]</a>              52383767
+<a href="./Menu">[GRAPH_MENU_TELA_7]</a>              52998207
+<a href="./Menu">[GRAPH_MENU_TELA_8]</a>              53612647
+<a href="./Menu">[GRAPH_MENU_TELA_9]</a>              54227087
+<a href="./Menu">[GRAPH_MENU_TELA_10]</a>             54841527
+<a href="./Menu">[GRAPH_MENU_TELA_11]</a>             55455967
+<a href="./Menu">[GRAPH_MENU_TELA_12]</a>             56070407
+<a href="./Menu">[GRAPH_MENU_TELA_13]</a>             56684847
+<a href="./Menu">[GRAPH_MENU_TELA_14]</a>             57299287
+<a href="./Menu">[GRAPH_MENU_TELA_15]</a>             57913727
+<a href="./Menu">[GRAPH_MENU_TELA_16]</a>             58528167
+<a href="./Menu">[GRAPH_MENU_TELA_17]</a>             59142607
+<a href="./Menu">[GRAPH_MENU_TELA_18]</a>             59757047
+<a href="./Menu">[GRAPH_MENU_TELA_19]</a>             60371487
 [SOUND_MENU]                     60985927
 [CONST_MENU]                     61062497
 [HOT_MENU]                       61063589
@@ -56,59 +56,59 @@ Sections (36 bytes):
 [MENU_INFO]                      61153718
 <a href="../Campaign">[CAMPAIGN]</a>                       61241482
 [CREDITS_INFO]                   113614179
-<a href="../Infotipo">[INFOTIPO]</a>                       113622304
-<a href="../Pict">[PICT_INIT]</a>                      113971525
-<a href="../Pict">[PICT_MAIN_640]</a>                  114607241
-<a href="../Pict">[PICT_MAIN_800]</a>                  115690089
-<a href="../Pict">[PICT_MAIN_1024]</a>                 117386057
-<a href="../Pict">[PICT_MULTI_640]</a>                 120161641
-<a href="../Pict">[PICT_MULTI_800]</a>                 121244489
-<a href="../Pict">[PICT_MULTI_1024]</a>                122940457
-<a href="../Pict">[PICT_HUMAN_640]</a>                 125716041
-<a href="../Pict">[PICT_HUMAN_800]</a>                 126798889
-<a href="../Pict">[PICT_HUMAN_1024]</a>                128494857
-<a href="../Pict">[PICT_ROBOT_640]</a>                 131270441
-<a href="../Pict">[PICT_ROBOT_800]</a>                 132353289
-<a href="../Pict">[PICT_ROBOT_1024]</a>                134049257
-<a href="../Pict">[PICT_COOP_640]</a>                  136824841
-<a href="../Pict">[PICT_COOP_800]</a>                  137907689
-<a href="../Pict">[PICT_COOP_1024]</a>                 139603657
-<a href="../Graph">[GRAPH_INT_ROB_640]</a>              142379241
+<a href="./Infotipo">[INFOTIPO]</a>                       113622304
+<a href="./Pict">[PICT_INIT]</a>                      113971525
+<a href="./Pict">[PICT_MAIN_640]</a>                  114607241
+<a href="./Pict">[PICT_MAIN_800]</a>                  115690089
+<a href="./Pict">[PICT_MAIN_1024]</a>                 117386057
+<a href="./Pict">[PICT_MULTI_640]</a>                 120161641
+<a href="./Pict">[PICT_MULTI_800]</a>                 121244489
+<a href="./Pict">[PICT_MULTI_1024]</a>                122940457
+<a href="./Pict">[PICT_HUMAN_640]</a>                 125716041
+<a href="./Pict">[PICT_HUMAN_800]</a>                 126798889
+<a href="./Pict">[PICT_HUMAN_1024]</a>                128494857
+<a href="./Pict">[PICT_ROBOT_640]</a>                 131270441
+<a href="./Pict">[PICT_ROBOT_800]</a>                 132353289
+<a href="./Pict">[PICT_ROBOT_1024]</a>                134049257
+<a href="./Pict">[PICT_COOP_640]</a>                  136824841
+<a href="./Pict">[PICT_COOP_800]</a>                  137907689
+<a href="./Pict">[PICT_COOP_1024]</a>                 139603657
+<a href="./Graph">[GRAPH_INT_ROB_640]</a>              142379241
 [MAPA_CEL_ROB_640]               143852489
 [MOUSE_ANIM_ROB_640]             143864108
 [CONST_ROB_640]                  143866628
 [HOT_ROB_640]                    143867832
 [FONT_ROB_640]                   143980955
 [SIMBOLO_ROB_640]                143982667
-<a href="../Graph">[GRAPH_INT_ROB_800]</a>              143990708
+<a href="./Graph">[GRAPH_INT_ROB_800]</a>              143990708
 [MAPA_CEL_ROB_800]               146019712
 [MOUSE_ANIM_ROB_800]             146031331
 [CONST_ROB_800]                  146033851
 [HOT_ROB_800]                    146035055
 [FONT_ROB_800]                   146148178
 [SIMBOLO_ROB_800]                146149890
-<a href="../Graph">[GRAPH_INT_ROB_1024]</a>             146157931
+<a href="./Graph">[GRAPH_INT_ROB_1024]</a>             146157931
 [MAPA_CEL_ROB_1024]              149248643
 [MOUSE_ANIM_ROB_1024]            149260262
 [CONST_ROB_1024]                 149262782
 [HOT_ROB_1024]                   149263986
 [FONT_ROB_1024]                  149377109
 [SIMBOLO_ROB_1024]               149378821
-<a href="../Graph">[GRAPH_INT_HUM_640]</a>              149386862
+<a href="./Graph">[GRAPH_INT_HUM_640]</a>              149386862
 [MAPA_CEL_HUM_640]               150860648
 [MOUSE_ANIM_HUM_640]             150872267
 [CONST_HUM_640]                  150874787
 [HOT_HUM_640]                    150875991
 [FONT_HUM_640]                   150989114
 [SIMBOLO_HUM_640]                150990826
-<a href="../Graph">[GRAPH_INT_HUM_800]</a>              150998867
+<a href="./Graph">[GRAPH_INT_HUM_800]</a>              150998867
 [MAPA_CEL_HUM_800]               153028816
 [MOUSE_ANIM_HUM_800]             153040435
 [CONST_HUM_800]                  153042955
 [HOT_HUM_800]                    153044159
 [FONT_HUM_800]                   153157282
 [SIMBOLO_HUM_800]                153158994
-<a href="../Graph">[GRAPH_INT_HUM_1024]</a>             153167035
+<a href="./Graph">[GRAPH_INT_HUM_1024]</a>             153167035
 [MAPA_CEL_HUM_1024]              156289098
 [MOUSE_ANIM_HUM_1024]            156300717
 [CONST_HUM_1024]                 156303237
