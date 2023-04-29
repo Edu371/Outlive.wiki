@@ -1,5 +1,3 @@
-# Anim01.paf
-
 EN: Introduction to Robot Campaign, "The Invasion"  
 PT: Introdução a Campanha Robô, "A invasão"  
 
