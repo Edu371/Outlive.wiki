@@ -11,7 +11,7 @@ PAF Video Technology é um formato de vídeo desenvolvido pela Continuum Enterta
 8-11:   Frame count
 12-15:  Width
 16-19:  Height
-20-23:  FPS
+20-23:  FPS                    (15)
 24-27:  Unknown                (Cutscene = 600000, Menu = 200000)
 28-31:  Has audio              (no = 0, yes = 1)
 32-35:  Bytes per Sample       (if has audio = 2)
