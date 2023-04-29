@@ -1,6 +1,6 @@
 # [GRAPH_SPR]
 default offset: 4108  
-[INFOTIPO](../Infotipo) indicates what subpalette of [SUBPALETA] is used in sprite, if not, is used a palette in [GRAPH_SPR] indicated by palette_offset
+[INFOTIPO](https://github.com/Edu371/Outlive/wiki/Infotipo) indicates what subpalette of [SUBPALETA] is used in sprite, if not, is used a palette in [GRAPH_SPR] indicated by palette_offset
 ### Header (262440 bytes)
 ```
 0-11: Magic (1)               [01 00 00 00 00 00 00 00 00 00 00 00] 
