@@ -1,5 +1,3 @@
-# Menu00.paf
-
 EN: rotating antenna that appears in multiplayer menu  
 PT: antena giratória que aparece no menu multijogador  
 
