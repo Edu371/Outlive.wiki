@@ -1,4 +1,3 @@
-# Menu01.paf
 EN: flag flying from the main menu  
 PT: bandeira flamulando do menu principal  
 
