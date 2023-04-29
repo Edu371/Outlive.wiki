@@ -16,7 +16,7 @@ Sections (36 bytes):
 
 **Header.py** output:  
 <pre>
-<a href="../Sprite">[GRAPH_SPR]</a>                      4108
+<a href="./Sprite">[GRAPH_SPR]</a>                      4108
 <a href="../Sprite">[SUBPALETA]</a>                      12481239
 [GUARD_MSK]                      13197983
 [FOG_MSK]                        13228747
