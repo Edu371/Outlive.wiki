@@ -11,7 +11,7 @@ Outlive é um jogo de Estratégia em tempo real desenvolvido e produzido pelo es
 
 ## Files
 * [Outlive.dat](https://github.com/Edu371/Outlive/wiki/Outlive.dat)
-* music.dat
+* [music.dat](https://github.com/Edu371/Outlive/wiki/music.dat)
 * [Menu00.paf](https://github.com/Edu371/Outlive/wiki/Menu00.paf)
 * [Menu01.paf](https://github.com/Edu371/Outlive/wiki/Menu01.paf)
 * [Menu02.paf](https://github.com/Edu371/Outlive/wiki/Menu02.paf)
