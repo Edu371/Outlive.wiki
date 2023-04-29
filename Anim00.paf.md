@@ -1,5 +1,3 @@
-# Anim00.paf
-
 EN: Game Introduction, plays when game starts  
 PT: Introdução do Jogo, roda quando o jogo é iniciado  
 
