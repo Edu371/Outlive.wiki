@@ -30,6 +30,7 @@ PAF Video Technology é um formato de vídeo desenvolvido pela Continuum Enterta
 	4 - Frame       [04 00 00 00]
 
 ### Palette
+24-bit color
 ```
 0-3:         Data Type                                  [01 00 00 00]
 4-7:         Size (12288) (4096 (colors) * 3 (24-bit))  [00 30 00 00]
