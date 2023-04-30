@@ -1,0 +1,47 @@
+16-bit Images
+# [GRAPH_MENU]
+8 images  
+### Header (20 bytes)
+```
+0-3:   Magic                 [01 00 00 00]
+4-7:   Image Count (8)       [08 00 00 00]
+8-11:  Unknown     (1804)    [0C 07 00 00]
+12-15: Unknown     (2718)    [9E 0A 00 00]
+16-19: Unused Data (1874853) [A5 9B 1C 00]
+```
+### Image
+```
+0-3:   Section Width
+4-7:   Section Height
+8-11:  Horizontal Sections
+12-15: Vertical Sections
+16-19: Unknown
+20-(20+size): IMAGE
+```
+Real Width = section_width * horizontal_sections  
+Real Height = section_height * vertical_sections  
+size = width * height * 2  
+
+# [GRAPH_MENU_TELA_*]
+1 image per GRAPH_MENU_TELA_*  
+Graph_Menu_Tela_1 is a blank image, has no use
+### Header (20 bytes)
+```
+0-3:   Magic                 [01 00 00 00]
+4-7:   Image Count (1)       [01 00 00 00]
+8-11:  Unknown
+12-15: Unknown
+16-19: Unknown
+```
+### Image
+```
+0-3:   Section Width
+4-7:   Section Height
+8-11:  Horizontal Sections
+12-15: Vertical Sections
+16-19: Unknown
+20-(20+size): IMAGE
+```
+Real Width = section_width * horizontal_sections  
+Real Height = section_height * vertical_sections  
+size = width * height * 2 
