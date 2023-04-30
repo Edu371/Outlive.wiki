@@ -43,5 +43,5 @@ default offset: 113622304
 564-565: Price
 566-751: Unknown
 752-753: initial_sprite (buildings only)
-754-910; Unknown
+754-910: Unknown
 ```
