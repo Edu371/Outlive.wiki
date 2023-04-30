@@ -28,18 +28,18 @@ default offset: 113622304
 359: width  (only in unit)
 360: height (only in unit)
 361-496: Unknown
-497-498: Unknown ???????
+497-498: Unknown
 499-500: Damage_1
 501-502: Damage_2
 503-527: Name
-528-545: Unknown ?????????
+528-545: Unknown
 546-547: HP
-548-549: Unknow
+548-549: SP (FFFF = No)
 550: Armor
 551: Attack Distance
-552: ?????????
+552: Unknown
 553: View Distance
 554-563: Unknown
 564-565: Price
-566-567: ????????
+566-910: Unknown
 ```
