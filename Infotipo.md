@@ -12,21 +12,21 @@ default offset: 113622304
 0-3: id
 4-7: Empty
 8-11: Unknown
-12: width
-13: height
-14-15: initial_sprite (if unit)
-16-19: Unknown (1057) [21 04 00 00]
-20-25: Empty
-26: width  (especial animation)
-27: height (especial animation)
-28-29: initial_sprite (especial animation)
+12: width  (animation_1)
+13: height (animation_1)
+14-15: initial_sprite (animation_1)(unit)
+16-19: Unknown
+20-25: Unknown
+26: width  (animation_2)
+27: height (animation_2)
+28-29: initial_sprite (animation_2)
 30-81: Empty
 82: width  (only in unit)
 83: height (only in unit)
 84-85: shadow_sprite (only in unit)
 86-358: Unknown
-359: width  (only in unit)
-360: height (only in unit)
+359: width        (REAL) <---------
+360: height       (REAL) <---------
 361-496: Unknown
 497-498: Unknown
 499-500: Damage_1
@@ -41,5 +41,7 @@ default offset: 113622304
 553: View Distance
 554-563: Unknown
 564-565: Price
-566-910: Unknown
+566-751: Unknown
+752-753: initial_sprite (buildings only)
+754-910; Unknown
 ```
