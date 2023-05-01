@@ -29,3 +29,13 @@
 3520-3583: Initial Audio
 3584-3647: Final Audio
 ```
+### Audio
+```
+0-3: Audio Ammount
+Audio Header (184 bytes)
+    0-43: WAV Header
+    44-171: Empty
+    172-175: Unknown
+    176-179: Size
+    180-183: Offset 
+```
