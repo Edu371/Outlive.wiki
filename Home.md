@@ -8,6 +8,7 @@ Outlive é um jogo de Estratégia em tempo real desenvolvido e produzido pelo es
 
 ## File Formats
 * [PAF Video Technology](https://github.com/Edu371/Outlive/wiki/PAF)
+* [Outlive Map File](./Map)
 
 ## Files
 * [Outlive.dat](https://github.com/Edu371/Outlive/wiki/Outlive.dat)
