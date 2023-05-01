@@ -1,9 +1,14 @@
 # PAF Video Technology
 **English:**  
-PAF Video Technology is video format developed by Continuum Entertainment between 1996 and 2001, The version used in the game is 2.0
+PAF Video Technology is video format developed by Continuum Entertainment between 1996 and 2001, The version used in the game is 2.0  
+
+>Note: Using PAFs created using PafCreator.py may cause game crash, Alt-F4 and Alt-Tab does not work, if it happens press Ctrl+Alt+Del, Change User, Back to Desktop, Win+R, taskmgr, ArrowDown until select Outlive.exe, Delete
 
 **Português:**  
-PAF Video Technology é um formato de vídeo desenvolvido pela Continuum Entertainment entre 1996 e 2001, A Versão usada no jogo é a 2.0
+PAF Video Technology é um formato de vídeo desenvolvido pela Continuum Entertainment entre 1996 e 2001, A Versão usada no jogo é a 2.0  
+
+>Obs: O uso de PAFs criados usando PafCreator.py pode fazer o jogo travar, Alt-F4 e Alt-Tab não funcionam, se isso acontecer pressione Ctrl+Alt+Del, Trocar usuário, Volte para a área trabalho, Win+R, taskmgr, Seta para Baixo até selecionar Outlive.exe, Delete
+
 ## Structure
 ### Header (128 bytes)
 ```
