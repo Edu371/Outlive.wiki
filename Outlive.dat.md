@@ -122,10 +122,10 @@ Sections (36 bytes):
 [MAPED_NEW_OPTIONS]              162450998
 [MAPED_TRIG_INFO]                162464358
 [MAPED_STRING]                   162516782
-[TERRAIN_FOREST]                 162536142
+<a href="./Terrain">[TERRAIN_FOREST]</a>                 162536142
 [MAPED_FOREST_DOODADS]           165330090
 [MAPED_FOREST_INFO]              165345094
-[TERRAIN_URBAN]                  165365366
+<a href="./Terrain">[TERRAIN_URBAN]</a>                  165365366
 [MAPED_URBAN_DOODADS]            167238530
 [MAPED_URBAN_INFO]               167251734
 [RESEARCH_BUTTON]                167272006
