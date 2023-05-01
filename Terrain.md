@@ -1,7 +1,9 @@
 # [TERRAIN_*]
 EN: Contains Terrain Textures  
-PT: Contém as texturas do terreno
+PT: Contém as texturas do terreno  
 
+**24-bit palettes**  
+**8-bit texture**
 ### Header
 ```
 0-3: Textures ammount
