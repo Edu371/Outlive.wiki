@@ -6,8 +6,8 @@ Outlive is a real-time strategy video game developed and produced by Brazilian s
 **Português:**  
 Outlive é um jogo de Estratégia em tempo real desenvolvido e produzido pelo estúdio Brasileiro Continuum Entertainment. É um jogo de estratégia em tempo real baseado em missões onde o jogador controla as forças militares humanas ou de robôs e tenta eliminar todas as forças opostas. Foi lançado em 2000 no Brasil (2001 no resto do mundo)
 
-[**Scripts**](../Scripts)  
-[Extracted](../Extracted)  
+[**Scripts**](../tree/main/Scripts)  
+[Extracted](../tree/main/Extracted)  
 [Extracted Google Drive](https://drive.google.com/drive/folders/10FfINiTMoqQ8j96Jn5pIPfOoQ4C8tOPx?usp=share_link)
 
 ## File Formats
