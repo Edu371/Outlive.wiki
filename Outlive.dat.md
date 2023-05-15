@@ -55,7 +55,7 @@ Sections (36 bytes):
 [MOUSE_ANIM_MENU]                61153566
 [MENU_INFO]                      61153718
 <a href="./Campaign">[CAMPAIGN]</a>                       61241482
-[CREDITS_INFO]                   113614179
+<a href="./Credits">[CREDITS_INFO]</a>                   113614179
 <a href="./Infotipo">[INFOTIPO]</a>                       113622304
 <a href="./Pict">[PICT_INIT]</a>                      113971525
 <a href="./Pict">[PICT_MAIN_640]</a>                  114607241
