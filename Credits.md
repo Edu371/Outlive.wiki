@@ -10,6 +10,7 @@
 18-20: Color3        RGB(0, 255, 255)     [00 FF FF]
 Sections (15 Bytes):
     0-3:  Offset        (Real Offset = Offset + 4041)
-    4-5:  Font Size
+    4:  Font Size
+    5:  Color
     6-14: Garbage
 ```
