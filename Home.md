@@ -1,5 +1,9 @@
 **This Wiki is available in English and Portuguese**  
 **Essa Wiki está disponível em Inglês e Português**
+
+>Note: Those Scripts are made to version 1.01  
+Obs: Esses Scripts foram feitos para versão 1.01
+
 # Outlive
 **English:**  
 Outlive is a real-time strategy video game developed and produced by Brazilian studio Continuum Entertainment. It is a mission-based real-time strategy game where the player controls either the human military or robot forces and attempts to eliminate all opposing forces. It was initially released in 2000 in Brazil (2001 for the rest of the world)  
