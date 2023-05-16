@@ -1,8 +1,10 @@
 # [CREDITS_INFO]
 
+Is possible add more colors  
+
 ### Header (4041 Bytes)
 ```
-0-3: Magic                                [03 00 00 00]
+0-3: Color Count        (3)               [03 00 00 00]
 4-7: Sections Count     (268)             [0C 01 00 00]
 8-11: Text Size         (4084)            [F4 0F 00 00]
 12-14: Color1        RGB(255, 255, 255)   [FF FF FF]
