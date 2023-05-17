@@ -6,7 +6,7 @@ PT: Contém o HUD, Cursored e Ícones do Jogo
 0-3:   Magic            [01 00 00 00]
 4-7:   Image Count (41) [29 00 00 00]
 8-11:  Unknown
-12-15: Sprites Ammoun
+12-15: Sprites Ammount
 16-19: Sprites Section Size
 ```
 ### Image
