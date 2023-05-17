@@ -7,7 +7,7 @@ PT: Contém o HUD, Cursored e Ícones do Jogo
 4-7:   Image Count (41) [29 00 00 00]
 8-11:  Unknown
 12-15: Unknown
-16-19: Unused Data
+16-19: Sprites Section Size
 ```
 ### Image
 ```
