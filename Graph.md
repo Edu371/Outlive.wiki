@@ -1,4 +1,4 @@
-# [GRAPH_INT_*_*]
+# [GRAPH_INT_*_ *]
 EN: Contains Game HUD, Cursor and Icons  
 PT: Contém o HUD, Cursored e Ícones do Jogo
 ### Header (20 bytes)
