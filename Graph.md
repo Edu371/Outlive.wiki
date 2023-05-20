@@ -1,6 +1,6 @@
 # [GRAPH_INT_*_ *]
 EN: Contains Game HUD, Cursor and Icons  
-PT: Contém o HUD, Cursored e Ícones do Jogo
+PT: Contém o HUD, Cursores e Ícones do Jogo
 ### Header (20 bytes)
 ```
 0-3:   Magic            [01 00 00 00]
