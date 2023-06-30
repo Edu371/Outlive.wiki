@@ -45,3 +45,19 @@ Graph_Menu_Tela_1 is a blank image, has no use
 Real Width = section_width * horizontal_sections  
 Real Height = section_height * vertical_sections  
 size = width * height * 2 
+
+# [MENU_INFO]
+
+### Header (8 bytes)
+```
+0-3: menu_count (25) [19 00 00 00]
+4-7: unknown    (32) [20 00 00 00]
+```
+
+### Sections (300 bytes)
+```
+0-11: Paf_name
+12-39: unknown
+40-43: Paf_x
+44-47: Paf_y
+```
