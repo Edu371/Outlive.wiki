@@ -53,7 +53,7 @@ Sections (36 bytes):
 [STRING_MENU]                    61143268
 [FONT_MENU]                      61152586
 [MOUSE_ANIM_MENU]                61153566
-[MENU_INFO]                      61153718
+<a href="./Menu">[MENU_INFO]</a>                      61153718
 <a href="./Campaign">[CAMPAIGN]</a>                       61241482
 <a href="./Credits">[CREDITS_INFO]</a>                   113614179
 <a href="./Infotipo">[INFOTIPO]</a>                       113622304
