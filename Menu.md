@@ -63,7 +63,7 @@ size = width * height * 2
 48-299: unknown
 ```
 
-### Unkown (2508 bytes)
+### Menu_tiles(2508 bytes)
 ```
 0-15:      Menu_Label
 16-95:     unknown
