@@ -50,8 +50,8 @@ size = width * height * 2
 
 ### Header (8 bytes)
 ```
-0-3: menu_count (25) [19 00 00 00]
-4-7: unknown    (32) [20 00 00 00]
+0-3: menu_count       (25) [19 00 00 00]
+4-7: unknown_count    (32) [20 00 00 00]
 ```
 
 ### Sections (300 bytes)
@@ -60,4 +60,14 @@ size = width * height * 2
 12-39: unknown
 40-43: Paf_x
 44-47: Paf_y
+48-299: unknown
+```
+
+### Unkown (2508 bytes)
+```
+0-15: Menu_Label
+16-95: unknown
+96-1295: menu_sprites_id
+1296-2495: shadow_sprites_id
+2496-2507: unknown
 ```
