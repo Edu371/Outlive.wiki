@@ -65,9 +65,11 @@ size = width * height * 2
 
 ### Menu_tiles(2508 bytes)
 ```
-0-15:      Menu_Label
+0-15:      Label_text
 16-95:     unknown
 96-1295:   menu_sprites_id
 1296-2495: shadow_sprites_id
-2496-2507: unknown
+2496-2499: Font_size
+2500-2503: Label_x (Center alignment)
+2504-2507: Label_y (North alignment)
 ```
