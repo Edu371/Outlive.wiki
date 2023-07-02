@@ -50,11 +50,11 @@ size = width * height * 2
 
 ### Header (8 bytes)
 ```
-0-3: menu_count       (25) [19 00 00 00]
-4-7: unknown_count    (32) [20 00 00 00]
+0-3: background_count       (25) [19 00 00 00]
+4-7: menu_count    (32) [20 00 00 00]
 ```
 
-### Sections (300 bytes)
+### Background (300 bytes)
 ```
 0-11: Paf_name
 12-39: unknown
@@ -63,7 +63,7 @@ size = width * height * 2
 48-299: unknown
 ```
 
-### Menu_tiles(2508 bytes)
+### Menu (2508 bytes)
 ```
 0-15:      Label_text
 16-95:     unknown
