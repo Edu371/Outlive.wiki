@@ -69,7 +69,7 @@ size = width * height * 2
 24-95:     unknown
 96-1295:   menu_sprites_id
 1296-2495: shadow_sprites_id
-2496-2499: Font_size
+2496-2499: Background_id
 2500-2503: Label_x (Center alignment)
 2504-2507: Label_y (North alignment)
 ```
