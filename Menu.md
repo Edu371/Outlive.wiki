@@ -65,8 +65,7 @@ size = width * height * 2
 
 ### Menu (2508 bytes)
 ```
-0-23:      Label_text
-24-95:     unknown
+0-95:      Label_text
 96-1295:   menu_sprites_id
 1296-2495: shadow_sprites_id
 2496-2499: Background_id
