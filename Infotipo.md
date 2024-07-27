@@ -45,3 +45,27 @@ default offset: 113622304
 752-753: initial_sprite (buildings only)
 754-910: Unknown
 ```
+
+### Unknown (33224 bytes)
+default offset in infotipo: 301545
+```
+0-3: size (33220) [C4 81 00 00]
+4-33223: Unknown
+```
+
+### Doodads (33224 bytes)
+default offset in infotipo: 334769
+
+6x8 grid for multi sprite buildings
+
+order: top to down then left to right
+
+the value is added to sprite_id_stage_* to determine the sprite id
+
+FF means no sprite
+
+```
+0-3: ammount (301) [2D 01 00 00]
+Sections (48 bytes):
+    0-47: Grid
+```
