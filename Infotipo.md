@@ -41,7 +41,11 @@ default offset: 113622304
 553: View Distance
 554-563: Unknown
 564-565: Price
-566-751: Unknown
+566-610: Unknown
+611-612: Peso
+613-616: Unknown
+617-618: habilidade_1 / peso máximo carregável (transportadores)
+619-751: Unknown
 752-753: initial_sprite (buildings only)
 754-910: Unknown
 ```
