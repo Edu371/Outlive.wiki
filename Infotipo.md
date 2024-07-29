@@ -121,7 +121,9 @@ default offset: 113622304
 826-827: shadow_doodads_id_9       (buildings only)
 828-829: shadow_sprite_id_stage_10 (buildings only)
 830-831: shadow_doodads_id_10      (buildings only)
-832-910: Unknown
+832-869: Unknown
+870-871: energy consumption
+872-910: Unknown
 ```
 
 ### Unknown (33224 bytes)
