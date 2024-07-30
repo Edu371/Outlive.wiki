@@ -67,7 +67,9 @@ default offset: 113622304
 499-500: Damage_1
 501-502: Damage_2
 503-527: Name
-528-545: Unknown
+528-530: Unknown
+531-532: ring_sprite_id
+533-545: Unknown
 546-547: HP
 548-549: SP (FFFF = No)
 550: Armor
