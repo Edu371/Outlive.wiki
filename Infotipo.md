@@ -124,13 +124,16 @@ default offset: 113622304
 828-829: shadow_sprite_id_stage_10 (buildings only)
 830-831: shadow_doodads_id_10      (buildings only)
 832-856: Unknown
-857-858: ring2_sprite_id ???
+857-858: energy_ring_sprite_id ???
 859-863: Unknown
 864-865: smoke_offset_x
 866-867: smoke_offset_y
 868-869: energy generation
 870-871: energy consumption
-872-910: Unknown
+872-880: Unknown
+881-884: Resources Processing / Extraction (QG, refinary, extractor)
+885-888: Resources Capacity                (QG, refinary)
+889-910: Unknown
 ```
 
 ### Unknown (33224 bytes)
