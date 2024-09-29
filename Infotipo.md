@@ -76,7 +76,8 @@ default offset: 113622304
 551: Attack Distance
 552: Unknown
 553: View Distance
-554-563: Unknown
+554: type (0 = aerial, 1 = terrestrial)
+555-563: Unknown
 564-565: Price
 566-610: Unknown
 611-612: Peso
