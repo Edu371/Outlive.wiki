@@ -56,7 +56,7 @@ little-endian signed
 0:  Use Internal Palette (if 1: uses [GRAPH_INT_*_ *] palette, if 0: uses [SUBPALETA] palette)
 1-4: spite_id            (13121 + n)
 5-6: palette_id          ([SUBPALETA] id)
-7-10: button_id          (13121 + n)
-11-14: button_palette_id (Unknown Location)
+7-10: button_sprite      (13121 + n)
+11-14: button_palette_id (also is the button_id in infotipo)
 15-18: thumbnail_id      (13121 + n) (Uses palette_id palette)
 ```
