@@ -18,6 +18,32 @@ PT: Contém o HUD, Cursores e Ícones do Jogo
 16-19: Unknown
 20-(20+size): IMAGE
 ```
+# [HOT_*_ *]
+indicates areas with mouse interaction, like buttons
+### Header (8 bytes)
+```
+0-3: ammount   (509)   [FD 01 00 00]
+4-7: text_size (18566) [86 48 00 00]
+```
+### Section (57 bytes)
+```
+0-12: Unknown
+13-16: text_offset
+17-20: Unknown
+21-24: text_length
+25-40: Unknown
+41-44: x_position
+45-48: y_position
+49-52: width
+53-56: height
+```
+### Texts (18566 bytes)
+Charset ISO-8859-1
+### Unknown (65536 bytes)
+256 sections of 256 bytes
+```
+0-255: Unknown
+```
 # [SIMBOLO_*_ *]
 indicates what subpalette of [SUBPALETA] is used in sprite
 ### Header (4 bytes)
