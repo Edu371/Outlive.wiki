@@ -129,5 +129,5 @@ Sections (36 bytes):
 [MAPED_URBAN_DOODADS]            167238530
 [MAPED_URBAN_INFO]               167251734
 [RESEARCH_BUTTON]                167272006
-[RESEARCH]                       167280154
+<a href="./Research">[RESEARCH]</a>                       167280154
 </pre>
