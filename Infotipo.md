@@ -62,7 +62,16 @@ default offset: 113622304
 88-358: Unknown
 359: width        (REAL) <---------
 360: height       (REAL) <---------
-361-496: Unknown
+361-363: Unknown
+364-387: button_ids_1 (16bit)
+388-411: button_ids_2 (16bit)
+412-435: button_ids_3 (16bit)
+436-459: button_ids_4 (16bit)
+460:     button_ammount_1
+461:     button_ammount_2
+462:     button_ammount_3
+463:     button_ammount_4
+464-496: Unknown
 497-498: Unknown
 499-500: Damage_1
 501-502: Damage_2
