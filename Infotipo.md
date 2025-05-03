@@ -153,7 +153,7 @@ default offset in infotipo: 301545
 4-33223: Unknown
 ```
 
-### Doodads (33224 bytes)
+### Doodads (14452 bytes)
 default offset in infotipo: 334769
 
 6x8 grid for multi sprite buildings
