@@ -72,7 +72,8 @@ default offset: 113622304
 462:     button_ammount_3
 463:     button_ammount_4
 464-496: Unknown
-497-498: Unknown
+497: Attacks (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
+498: Unknown
 499-500: Damage_1
 501-502: Damage_2
 503-527: Name
@@ -92,7 +93,8 @@ default offset: 113622304
 611-612: Peso
 613-616: Unknown
 617-618: habilidade_1 / peso máximo carregável (transportadores)
-619-751: Unknown
+619-703: Unknown
+704-751: Sections (0=empty, 1=full, 2=?, 3=resources transfer spot, 4=?)
 752-753: sprite_id_stage_1         (buildings only)
 754-755: doodads_id_1              (buildings only)
 756-757: sprite_id_stage_2         (buildings only)
