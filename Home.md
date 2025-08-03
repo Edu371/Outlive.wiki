@@ -31,7 +31,7 @@ Outlive é um jogo de Estratégia em tempo real desenvolvido e produzido pelo es
 
 ## External Tools
 * [HexEditor](https://hexed.it/)
-* [RawPixelsViewer](https://codestation.ch/)
+* [RawPixelsViewer](https://vic4key.github.io/rawpixels_net/)
 * [FFmpeg](https://ffmpeg.org/)
 * [Audacity](https://www.audacityteam.org/)
 
