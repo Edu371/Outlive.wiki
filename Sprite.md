@@ -5,8 +5,8 @@ default offset: 4108
 ```
 0-3:   Magic                      [01 00 00 00]
 4-7:   Image Count      (0)       [00 00 00 00]
-8-11:  Sections Ammount (0)       [00 00 00 00] 
-12-15: Sprite ammount (13121) [41 33 00 00]
+8-11:  Sections Amount (0)       [00 00 00 00] 
+12-15: Sprite amount (13121) [41 33 00 00]
 16-19: size (without header) (12214691)
 Sections (20 bytes):
     0-3: image_offset
@@ -30,7 +30,7 @@ default offset: 12481239
 **16-bit color**
 ### Header (968 bytes)
 ```
-0-3: palettes ammount  (60)                      [3C 00 00 00]
+0-3: palettes amount  (60)                      [3C 00 00 00]
 4-7: size              (without header) (715776) [00 EC 0A 00]
 Palettes (16 bytes):
     0-3: offset
