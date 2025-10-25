@@ -5,7 +5,7 @@ PT: Contém informação de todas as unidades e contruções (nome, vida, blinda
 default offset: 113622304  
 ### Header (4 bytes)
 ```
-0-3: ammount (331) [4B 01 00 00]
+0-3: amount (331) [4B 01 00 00]
 ```
 ### Section (911 bytes)
 ```
@@ -67,10 +67,10 @@ default offset: 113622304
 388-411: button_ids_2 (16bit) (up to 12 buttons)
 412-435: button_ids_3 (16bit) (up to 12 buttons)
 436-459: button_ids_4 (16bit) (up to 12 buttons)
-460:     button_ammount_1
-461:     button_ammount_2
-462:     button_ammount_3
-463:     button_ammount_4
+460:     button_amount_1
+461:     button_amount_2
+462:     button_amount_3
+463:     button_amount_4
 464-496: Unknown
 497: Attacks (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
 498: Unknown
@@ -167,7 +167,7 @@ the value is added to sprite_id_stage_* to determine the sprite id
 FF means no sprite
 
 ```
-0-3: ammount (301) [2D 01 00 00]
+0-3: amount (301) [2D 01 00 00]
 Sections (48 bytes):
     0-47: Grid
 ```
