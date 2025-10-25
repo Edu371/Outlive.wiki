@@ -5,8 +5,8 @@
 ```
 0-3:   Magic                          [01 00 00 00]
 4-7:   Image Count          (8)       [08 00 00 00]
-8-11:  Sections Ammount     (1804)    [0C 07 00 00]
-12-15: Sprites Ammount      (2718)    [9E 0A 00 00]
+8-11:  Sections Amount     (1804)    [0C 07 00 00]
+12-15: Sprites Amount      (2718)    [9E 0A 00 00]
 16-19: Sprites Section Size (1874853) [A5 9B 1C 00]
 ```
 ### Image
@@ -29,7 +29,7 @@ Graph_Menu_Tela_1 is a blank image, has no use
 ```
 0-3:   Magic                      [01 00 00 00]
 4-7:   Image Count      (1)       [01 00 00 00]
-8-11:  Sections Ammount (300)     [2C 01 00 00]
+8-11:  Sections Amount (300)     [2C 01 00 00]
 12-15: Unknown
 16-19: Unknown
 ```
