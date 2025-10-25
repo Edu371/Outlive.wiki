@@ -39,3 +39,23 @@ Audio Header (184 bytes)
     176-179: Size
     180-183: Offset 
 ```
+### Heróis (544 bytes) (8 Heróis)
+```
+Herói (68 bytes)
+    0-27: Nome
+    28-29: Dano1
+    30-31: Dano2
+    32-33: UNKNOWN
+    34-35: Vida
+    36: Cor
+    37: Blindagem
+    38: Raio de Tiro
+    39: Raio de Visão
+    40: ícone (Maxwell = 56)
+    41-48: SoundSet1 (8 sons, 1 byte cada) (some 306 para obter o id do som)
+    49-56: SoundSet2 (8 sons, 1 byte cada) (some 306 para obter o id do som)
+    57-64: SoundSet3 (8 sons, 1 byte cada) (some 306 para obter o id do som)
+    65: SoundSet1_ammount
+    66: SoundSet2_ammount
+    67: SoundSet3_ammount
+```
