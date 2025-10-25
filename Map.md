@@ -9,9 +9,9 @@
 16-19: Empty
 20-23: Width
 24-27: Height
-28-31: Teams Ammount
-32-35: Objects Ammount
-36-39: Especial Effects Ammount (Especial Objects)
+28-31: Teams Amount
+32-35: Objects Amount
+36-39: Especial Effects Amount (Especial Objects)
 40-43: Has Password (0 = No, 1 = Yes)
 44-47: Unknown
 48-51: Unknown
@@ -31,7 +31,7 @@
 ```
 ### Audio
 ```
-0-3: Audio Ammount
+0-3: Audio Amount
 Audio Header (184 bytes)
     0-43: WAV Header
     44-171: Empty
@@ -55,7 +55,7 @@ Herói (68 bytes)
     41-48: SoundSet1 (8 sons, 1 byte cada) (some 306 para obter o id do som)
     49-56: SoundSet2 (8 sons, 1 byte cada) (some 306 para obter o id do som)
     57-64: SoundSet3 (8 sons, 1 byte cada) (some 306 para obter o id do som)
-    65: SoundSet1_ammount
-    66: SoundSet2_ammount
-    67: SoundSet3_ammount
+    65: SoundSet1_amount
+    66: SoundSet2_amount
+    67: SoundSet3_amount
 ```
