@@ -8,7 +8,7 @@ PT: Contém as texturas do terreno
 ```
 0-3: Textures amount
 4-7: palettes amount
-8-11: size (total_size - (12 + textures_ammount * 16) - (palettes_ammount * 768))
+8-11: size (total_size - (12 + textures_amount * 16) - (palettes_amount * 768))
 Section (16 bytes):
     0-3:   offset
     4-7:   palette
