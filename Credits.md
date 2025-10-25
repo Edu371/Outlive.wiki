@@ -11,7 +11,7 @@ Is possible add more colors
 15-17: Color2        RGB(0, 192, 192)     [00 C0 C0]
 18-20: Color3        RGB(0, 255, 255)     [00 FF FF]
 Sections (15 Bytes):
-    0-3:  Offset        (Real Offset = Offset + 4041)
+    0-3:  Offset        (Real Offset = Offset + Header size)
     4:  Font Size
     5:  Color
     6-14: Garbage
