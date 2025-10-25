@@ -8,7 +8,7 @@ Arquivo Principal do Jogo, contém Sprites, Efeitos Sonoros, Imagens, Strings, C
 
 ### Header  (4108 bytes)
 ```
-0-3: Sections ammount  (114)  [72 00 00 00]  
+0-3: Sections amount  (114)  [72 00 00 00]  
 Sections (36 bytes):
   0-31:  Section Name
   32-35: Offset
