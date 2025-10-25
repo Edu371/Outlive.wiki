@@ -5,8 +5,8 @@ PT: Contém o HUD, Cursores e Ícones do Jogo
 ```
 0-3:   Magic            [01 00 00 00]
 4-7:   Image Count (41) [29 00 00 00]
-8-11:  Sections Ammount
-12-15: Sprites Ammount
+8-11:  Sections Amount
+12-15: Sprites Amount
 16-19: Sprites Section Size
 ```
 ### Image
@@ -22,7 +22,7 @@ PT: Contém o HUD, Cursores e Ícones do Jogo
 indicates areas with mouse interaction, like buttons
 ### Header (8 bytes)
 ```
-0-3: ammount   (509)   [FD 01 00 00]
+0-3: amount   (509)   [FD 01 00 00]
 4-7: text_size (18566) [86 48 00 00]
 ```
 ### Section (57 bytes)
