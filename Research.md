@@ -5,7 +5,7 @@ PT: Contém informações de pesquisa (nome, descrição, preço, tempo, pesquis
 default offset: 167280154
 ### Header (4 bytes)
 ```
-0-3: ammount (152) [98 00 00 00]
+0-3: amount (152) [98 00 00 00]
 ```
 ### Section (75 bytes)
 ```
