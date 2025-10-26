@@ -63,13 +63,15 @@
 32-35: Jogador Oculto (0=oculto, 1=normal)
 36-67: Unknown
 68-75: Diplomacia (1 byte por player, 0=Inimigo, 1=Neutro, 2=Aliado)
-76-331: Pesquisas (1 byte por pesquisa, 0=Não Pesquisada, 1=Pesquisada, 2=Desativada)
+76-331: Pesquisas (1 byte por pesquisa, 0=Não Pesquisada, 1=Pesquisada, FF=Desativada)
 332-1867: Introdução
 1868-2059: Objetivos
 2060-2123: Som de Introdução
 2124-2187: Nome do Jogador
 ```
+### Terrain ((Width * Height * 2) bytes)
 ### Heróis (544 bytes) (8 Heróis)
+offset = 3776 + (2188 * Player_count) + Terrain_size
 ```
 Herói (68 bytes)
     0-27: Nome
