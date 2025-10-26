@@ -13,9 +13,10 @@
 32-35: Objects Amount
 36-39: Especial Effects Amount (Especial Objects)
 40-43: Has Password (0 = No, 1 = Yes)
-44-47: Unknown
-48-51: Unknown
-52-53: Protected (0 = No, 1 = Yes) (Campaign Maps are Protected)
+44-47: initial Text Background Image (FFFFFFFF if disabled)
+48-51: initial Text Background Image (FFFFFFFF if disabled)
+52: Tela de Créditos após a animação final
+53: Protected (0 = No, 1 = Yes) (Campaign Maps are Protected)
 54-57: Size (Without Audio) (Audio Offset)
 58-73: Unknown
 74-77: Version ("1.00")
@@ -31,7 +32,23 @@
 1984-3519: Final Text
 3520-3583: Initial Audio
 3584-3647: Final Audio
-3648-3775: Unknown
+3648-3651: Máximo de Abomináveis
+3652-3655: Taxa de Criação de Abomináveis
+3656-3659: Nível de Revolta de Abomináveis
+3660-3663: Velocidade de Atualização do Mercado
+3664-3667: Máximo de unidades a venda
+3668-3671: Taxa de Surgimento no Mercado (Construtor)
+3672-3675: Taxa de Surgimento no Mercado (Coletor)
+3676-3679: Taxa de Surgimento no Mercado (Explorador)
+3680-3683: Taxa de Surgimento no Mercado (Dominador)
+3684-3687: Taxa de Surgimento no Mercado (Lança-Mísseis)
+3688-3691: Taxa de Surgimento no Mercado (Lança-Chamas)
+3692-3695: Taxa de Surgimento no Mercado (Tanque)
+3696-3699: Taxa de Surgimento no Mercado (Tanque Pesado)
+3700-3703: Taxa de Surgimento no Mercado (Transportador)
+3704-3707: Taxa de Surgimento no Mercado (Helicóptero)
+3708-3711: Taxa de Surgimento no Mercado (Caça)
+3712-3775: Empty
 ```
 ### Player (2188 bytes)
 ```
