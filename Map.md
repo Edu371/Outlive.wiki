@@ -1,11 +1,11 @@
 # Outlive Map File
 
-### Header
+### Header (3776 bytes)
 ```
 0-3: Magic     ("OM") [4F 4D 00 00]
 4-7: Unknown
 8-11: Size     (Total)
-12-15: Unknown (3776) [C0 0E 00 00]
+12-15: Header_size (3776) [C0 0E 00 00]
 16-19: Empty
 20-23: Width
 24-27: Height
@@ -19,7 +19,10 @@
 54-57: Size (Without Audio) (Audio Offset)
 58-73: Unknown
 74-77: Version ("1.00")
-78-175: Empty
+78-79: Empty
+80-111: Initial Animation
+112-143: Final Animation
+144-175: Final Animation
 176-207: Title (Unused)
 208-239: Title
 240-431: Description
@@ -28,16 +31,26 @@
 1984-3519: Final Text
 3520-3583: Initial Audio
 3584-3647: Final Audio
+3648-3775: Unknown
 ```
-### Audio
+### Player (2188 bytes)
 ```
-0-3: Audio Amount
-Audio Header (184 bytes)
-    0-43: WAV Header
-    44-171: Empty
-    172-175: Unknown
-    176-179: Size
-    180-183: Offset 
+0-3: Tipo (0=Player, 1=Bot)
+4-7: Raça (0=Humano, 1=Robô)
+8-11: Cor
+12-15: Unknown (Igual a cor)
+16-19: Créditos Iniciais
+20-23: Posição inicial x
+24-27: Posição inicial y
+28-31: Unknown
+32-35: Jogador Oculto (0=oculto, 1=normal)
+36-67: Unknown
+68-75: Diplomacia (1 byte por player, 0=Inimigo, 1=Neutro, 2=Aliado)
+76-331: Pesquisas (1 byte por pesquisa, 0=Não Pesquisada, 1=Pesquisada, 2=Desativada)
+332-1867: Introdução
+1868-2059: Objetivos
+2060-2123: Som de Introdução
+2124-2187: Nome do Jogador
 ```
 ### Heróis (544 bytes) (8 Heróis)
 ```
@@ -58,4 +71,14 @@ Herói (68 bytes)
     65: SoundSet1_amount
     66: SoundSet2_amount
     67: SoundSet3_amount
+```
+### Audio
+```
+0-3: Audio Amount
+Audio Header (184 bytes)
+    0-43: WAV Header
+    44-171: Empty
+    172-175: Unknown
+    176-179: Size
+    180-183: Offset 
 ```
