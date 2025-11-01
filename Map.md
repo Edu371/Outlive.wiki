@@ -101,9 +101,9 @@ Unit (18 bytes)
     5-6: HP
     7-8: SP
     9-10: Purity
-    11-12:
+    11-12: UNKNOWN
     13-14: Type (0 = Uranium, 1 = Iron)
-    15-16: 
+    15-16: UNKNOWN
     17: Hero-Group (4 most significant bits for Hero, 4 least for Group)
 ```
 ### Audio
