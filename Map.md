@@ -91,7 +91,8 @@ Herói (68 bytes)
     66: SoundSet2_amount
     67: SoundSet3_amount
 ```
-### Units/Buildings
+### Units/Buildings (Objects_Amount * 18 bytes)
+offset = 3776 + (2188 * Player_count) + Terrain_size + 544
 ```
 Unit (18 bytes)
     0: Player (8 = environment)
