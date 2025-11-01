@@ -77,7 +77,7 @@ Herói (68 bytes)
     0-27: Nome
     28-29: Dano1
     30-31: Dano2
-    32-33: UNKNOWN
+    32-33: Unit_id (Real Unit Id = Objects_Amount - Unit_id)
     34-35: Vida
     36: Cor
     37: Blindagem
@@ -90,6 +90,21 @@ Herói (68 bytes)
     65: SoundSet1_amount
     66: SoundSet2_amount
     67: SoundSet3_amount
+```
+### Units/Buildings
+```
+Unit (18 bytes)
+    0: Player (8 = environment)
+    1-2: infotipo_id
+    3: X
+    4: Y
+    5-6: HP
+    7-8: SP
+    9-10: Purity
+    11-12:
+    13-14: Type (0 = Uranium, 1 = Iron)
+    15-16: 
+    17: Hero-Group (4 most significant bits for Hero, 4 least for Group)
 ```
 ### Audio
 ```
