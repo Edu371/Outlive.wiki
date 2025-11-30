@@ -17,7 +17,8 @@ default offset: 113622304
 12:    width                  (animation_1)
 13:    height                 (animation_1)
 14-15: initial_sprite         (animation_1)
-16-17: Unknown                (animation_1)
+16: has_multiple_directions   (animation_1)
+17: ammount_frames            (animation_1)
 
 18-21: Empty                  (animation_2)
 22-23: animation_position_x   (animation_2)
@@ -25,7 +26,8 @@ default offset: 113622304
 26:    width                  (animation_2)
 27:    height                 (animation_2)
 28-29: initial_sprite         (animation_2)
-30-31: Unknown                (animation_2)
+30: has_multiple_directions   (animation_2)
+31: ammount_frames            (animation_2)
 
 32-35: Empty                  (animation_3)
 36-37: animation_position_x   (animation_3)
@@ -33,7 +35,8 @@ default offset: 113622304
 40:    width                  (animation_3)
 41:    height                 (animation_3)
 42-43: initial_sprite         (animation_3)
-44-45: Unknown                (animation_3)
+44: has_multiple_directions   (animation_3)
+45: ammount_frames            (animation_3)
 
 46-49: Empty                  (animation_4)
 50-51: animation_position_x   (animation_4)
@@ -41,7 +44,8 @@ default offset: 113622304
 54:    width                  (animation_4)
 55:    height                 (animation_4)
 56-57: initial_sprite         (animation_4)
-58-59: Unknown                (animation_4)
+58: has_multiple_directions   (animation_4)
+59: ammount_frames            (animation_4)
 
 60-63: Empty                  (animation_5)
 64-65: animation_position_x   (animation_5)
@@ -49,7 +53,8 @@ default offset: 113622304
 68:    width                  (animation_5)
 69:    height                 (animation_5)
 70-71: initial_sprite         (animation_5)
-72-73: Unknown                (animation_5)
+72: has_multiple_directions   (animation_5)
+73: ammount_frames            (animation_5)
 
 74-77: Empty                  (animation_6 or unit shadow)
 78-79: animation_position_x   (animation_6 or unit shadow)
@@ -57,7 +62,8 @@ default offset: 113622304
 80:    width                  (animation_6 or unit shadow)
 83:    height                 (animation_6 or unit shadow)
 84-85: initial_sprite         (animation_6 or unit shadow)
-86-87: Unknown                (animation_6 or unit shadow)
+86: has_multiple_directions   (animation_6 or unit shadow)
+87: ammount_frames            (animation_6 or unit shadow)
 
 88-358: Unknown
 359: width        (REAL) <---------
