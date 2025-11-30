@@ -84,9 +84,9 @@ Herói (68 bytes)
     38: Raio de Tiro
     39: Raio de Visão
     40: ícone (Maxwell = 56)
-    41-48: SoundSet1 (8 sons, 1 byte cada) (some 306 para obter o id do som)
-    49-56: SoundSet2 (8 sons, 1 byte cada) (some 306 para obter o id do som)
-    57-64: SoundSet3 (8 sons, 1 byte cada) (some 306 para obter o id do som)
+    41-48: SoundSet1 (8 sons, 1 byte cada) (some 306 para obter o id do som) (interação)
+    49-56: SoundSet2 (8 sons, 1 byte cada) (some 306 para obter o id do som) (movimentação)
+    57-64: SoundSet3 (8 sons, 1 byte cada) (some 306 para obter o id do som) (ataque)
     65: SoundSet1_amount
     66: SoundSet2_amount
     67: SoundSet3_amount
