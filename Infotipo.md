@@ -65,7 +65,14 @@ default offset: 113622304
 86: has_multiple_directions   (animation_6 or unit shadow)
 87: Unknown                   (animation_6 or unit shadow)
 
-88-358: Unknown
+88: animation_1_offset
+89: animation_2_offset
+90: animation_3_offset
+91: animation_4_offset
+92: animation_5_offset
+93: animation_6_offset
+94-95: Empty
+96-358: Unknown
 359: width        (REAL) <---------
 360: height       (REAL) <---------
 361-363: Unknown
