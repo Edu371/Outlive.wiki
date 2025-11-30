@@ -72,8 +72,8 @@ default offset: 113622304
 462:     button_amount_3
 463:     button_amount_4
 464-496: Unknown
-497: Attacks (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
-498: Unknown
+497: Attacks1 (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
+498: Attacks2 (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
 499-500: Damage_1
 501-502: Damage_2
 503-527: Name
