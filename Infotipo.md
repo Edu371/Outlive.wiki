@@ -76,8 +76,7 @@ default offset: 113622304
 498: Attacks2 (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
 499-500: Damage_1
 501-502: Damage_2
-503-527: Name
-528-530: Unknown
+503-530: Name
 531-532: ring_sprite_id
 533-545: Unknown
 546-547: HP
