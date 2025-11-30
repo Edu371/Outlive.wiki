@@ -106,7 +106,7 @@ default offset: 113622304
 617-618: habilidade_1 / peso máximo carregável (transportadores)
 619-623: Unknown
 624-703: Unknown (buildings only)
-704-751: Sections (0=empty, 1=full, 2=?, 3=resources transfer spot, 4=?)
+704-751: Sections (0=empty, 1=full, 2=building_spot?, 3=resources_transfer_spot, 4=building_spot?(leaves after building))
 752-753: sprite_id_stage_1         (buildings only)
 754-755: doodads_id_1              (buildings only)
 756-757: sprite_id_stage_2         (buildings only)
