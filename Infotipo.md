@@ -78,7 +78,9 @@ default offset: 113622304
 501-502: Damage_2
 503-530: Name
 531-532: ring_sprite_id
-533-545: Unknown
+533-534: ring_sprite_offset_x
+535-536: ring_sprite_offset_y
+537-545: Unknown
 546-547: HP
 548-549: SP (FFFF = No)
 550: Armor
