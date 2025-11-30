@@ -83,12 +83,21 @@ default offset: 113622304
 548-549: SP (FFFF = No)
 550: Armor
 551: Attack Distance
-552: Unknown
+552: Empty
 553: View Distance
 554: type (0 = aerial, 1 = terrestrial)
 555-563: Unknown
 564-565: Price
-566-610: Unknown
+566-576: Unknown
+577-578: SoundSet_offset  (SoundSet1)
+579-580: SoundSet_offset2 (SoundSet2, SoundSet3)
+581-588: SoundSet1 (8 sons, 1 byte cada) (interação)
+589-596: SoundSet2 (8 sons, 1 byte cada) (movimentação)
+597-604: SoundSet3 (8 sons, 1 byte cada) (ataque)
+605: SoundSet1_amount
+606: SoundSet2_amount
+607: SoundSet3_amount
+608-610: Unknown
 611-612: Peso
 613-616: Unknown
 617-618: habilidade_1 / peso máximo carregável (transportadores)
