@@ -72,7 +72,10 @@ default offset: 113622304
 92: animation_5_offset
 93: animation_6_offset
 94-95: Empty
-96-358: Unknown
+96-351: Animation
+352-356: Unknown
+357: Animation_ammount
+358: Unknown
 359: width        (REAL) <---------
 360: height       (REAL) <---------
 361-363: Unknown
