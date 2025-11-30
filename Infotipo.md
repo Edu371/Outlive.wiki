@@ -59,7 +59,7 @@ default offset: 113622304
 74-77: Empty                  (animation_6 or unit shadow)
 78-79: animation_position_x   (animation_6 or unit shadow)
 80-81: animation_position_y   (animation_6 or unit shadow)
-80:    width                  (animation_6 or unit shadow)
+82:    width                  (animation_6 or unit shadow)
 83:    height                 (animation_6 or unit shadow)
 84-85: initial_sprite         (animation_6 or unit shadow)
 86: has_multiple_directions   (animation_6 or unit shadow)
