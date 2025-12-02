@@ -177,6 +177,7 @@ default offset: 113622304
 ```
 
 ### Unknown (33224 bytes)
+relacionado a seleção de unidades
 default offset in infotipo: 301545
 ```
 0-3: size (33220) [C4 81 00 00]
