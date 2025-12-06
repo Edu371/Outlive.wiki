@@ -87,7 +87,10 @@ default offset: 113622304
 461:     button_amount_2
 462:     button_amount_3
 463:     button_amount_4
-464-496: Unknown
+464-488: Unknwon
+489: attack_speed_1 (ticks per attack) (divide by 15 to get time in seconds)
+490: attack_speed_2 (ticks per attack) (divide by 15 to get time in seconds)
+491-496: Unknown
 497: Attacks1 (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
 498: Attacks2 (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
 499-500: Damage_1
