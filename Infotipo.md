@@ -116,7 +116,8 @@ default offset: 113622304
 605: SoundSet1_amount
 606: SoundSet2_amount
 607: SoundSet3_amount
-608-610: Unknown
+608: Speed
+609-610: Unknown
 611-612: Peso
 613-616: Unknown
 617-618: habilidade_1 / peso máximo carregável (transportadores)
