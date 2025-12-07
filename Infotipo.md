@@ -110,7 +110,9 @@ default offset: 113622304
 555-563: Unknown
 564-565: Price
 566-567: build_time (divide by 5 to get time in seconds)
-568-576: Unknown
+568-571: Unknown
+572:     Race (0=Human, 1=Robot, 3=environment)
+573-576: Unknown
 577-578: SoundSet_offset  (SoundSet1)
 579-580: SoundSet_offset2 (SoundSet2, SoundSet3)
 581-588: SoundSet1 (8 sons, 1 byte cada) (interação)
@@ -125,7 +127,7 @@ default offset: 113622304
 613-616: Unknown
 617-618: habilidade_1 / peso máximo carregável (transportadores)
 619-623: Unknown
-624-703: Unknown (buildings only)
+624-703: Unknown (buildings only ?)
 704-751: Sections (0=empty, 1=full, 2=building_spot?, 3=resources_transfer_spot, 4=building_spot?(leaves after building))
 752-753: sprite_id_stage_1         (buildings only)
 754-755: doodads_id_1              (buildings only)
