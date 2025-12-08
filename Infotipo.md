@@ -73,7 +73,9 @@ default offset: 113622304
 93: animation_6_offset
 94-95: Empty
 96-351: Animation
-352-356: Unknown
+352-353: offset_x (signed) (relative to the center, sum 144 to get absolute value)
+354-355: offset_y (signed) (relative to the center, sum 96 to get absolute value)
+356: Unknown
 357: Animation_ammount
 358: Unknown
 359: width        (REAL) <---------
