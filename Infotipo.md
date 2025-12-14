@@ -92,7 +92,10 @@ default offset: 113622304
 464-488: Unknwon
 489: attack_speed_1 (ticks per attack) (divide by 15 to get time in seconds)
 490: attack_speed_2 (ticks per attack) (divide by 15 to get time in seconds)
-491-496: Unknown
+491: attack1_omnidirectional
+492: attack2_omnidirectional
+493-494: attack1_projectile_id
+495-496: attack2_projectile_id
 497: Attacks1 (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
 498: Attacks2 (least significant bit = terrestrial unit, then aerial unit, then building (2 = attacks only aerial, 5 = dont attacks aerial, 7 = attacks all))
 499-500: Damage_1
