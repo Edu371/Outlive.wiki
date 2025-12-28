@@ -75,7 +75,7 @@ default offset: 113622304
 96-351: Animation
 352-353: offset_x (signed) (relative to the center, sum 144 to get absolute value)
 354-355: offset_y (signed) (relative to the center, sum 96 to get absolute value)
-356: Unknown
+356: type (0 = Unit, 1 = Building, 2 = Projectiles/Explosions)
 357: Animation_ammount
 358: Unknown
 359: width        (REAL) <---------
